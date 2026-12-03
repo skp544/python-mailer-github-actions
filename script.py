@@ -1,4 +1,4 @@
-import smptlib
+import smtplib
 from email.mime.text import (
     MIMEText,
 )  # mimetext is a class that represents the text 0f the email
